@@ -1,0 +1,88 @@
+/* Gato's Card Tools */
+
+/* Hand Mini Bar card (bar and stack window): small button in the top-right corner, shown on hover. */
+.hand-mini-bar-card,
+.hand-mini-bar-window-card {
+  position: relative;
+}
+
+.hand-mini-bar-card > .gatos-card-return,
+.hand-mini-bar-window-card > .gatos-card-return {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 18px;
+  height: 18px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  line-height: 1;
+  color: #f0f0e0;
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid #c9c7b8;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* Bar cards overlap; keep the button on the visible right part of the card. */
+.hand-mini-bar-card > .gatos-card-return {
+  right: 16px;
+}
+
+.hand-mini-bar-card:hover > .gatos-card-return,
+.hand-mini-bar-window-card:hover > .gatos-card-return {
+  display: flex;
+}
+
+.hand-mini-bar-card > .gatos-card-return:hover,
+.hand-mini-bar-window-card > .gatos-card-return:hover {
+  color: #fff;
+  background: #7a1d1d;
+  box-shadow: 0 0 5px #fff;
+}
+
+/* Hand Mini Bar: "all back to deck" column after draw / pass. */
+.hand-mini-bar-hand:has(.gatos-card-return-all) {
+  max-width: 226px;
+}
+
+.hand-mini-bar-hand .gatos-card-return-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 23px;
+  height: 52px;
+  box-sizing: border-box;
+  color: #c9c7b8;
+  font-size: 14px;
+  background: url(../../../ui/denim075.png) repeat;
+  border: 1px solid #000;
+  border-left: none;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+.hand-mini-bar-hand .gatos-card-return-all:hover {
+  color: #fff;
+  box-shadow: 0 0 5px #fff;
+}
+
+/* The actions column is no longer the last one. */
+.hand-mini-bar-hand:has(.gatos-card-return-all) .hand-mini-bar-actions,
+.hand-mini-bar-hand:has(.gatos-card-return-all) .hand-mini-bar-draw,
+.hand-mini-bar-hand:has(.gatos-card-return-all) .hand-mini-bar-pass {
+  border-radius: 0;
+}
+
+/* Core hand / pile sheet control. */
+.sheet.cards-config .controls > .gatos-card-return,
+.application .cards .controls > .gatos-card-return {
+  margin-right: 4px;
+}
+
+.gatos-card-by {
+  opacity: 0.75;
+  font-size: 0.9em;
+}

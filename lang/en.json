@@ -1,0 +1,25 @@
+{
+  "GATOSCARD": {
+    "ReturnOne": "Return to deck",
+    "ReturnAll": "Return all cards to their decks",
+    "ReturnAllConfirm": "Return all {number} cards in {name} to their original decks?",
+    "ReturnedOne": "{link}: returned {card} to {deck}",
+    "ReturnedMany": "{link}: returned {number} cards to their decks",
+    "FaceDown": "a face-down card",
+    "NothingToReturn": "There are no cards to return to a deck.",
+    "NotOwner": "Only an owner of this hand can return its cards.",
+    "NoGM": "You may not change the deck and no GM is connected to do it for you.",
+    "Failed": "The cards could not be returned.",
+    "NoHand": "No hand is assigned to this bar yet.",
+    "NeedLib": "Gato's Card Tools: the gatos-lib module must be active.",
+    "Settings": {
+      "placement": {
+        "name": "Where returned cards go",
+        "hint": "Where a card goes inside its deck when it is returned. Foundry puts it back on top, so it is the next card drawn. Also applies to the hand sheet's Reset, Hand Mini Bar's Reset and passing a card to its deck.",
+        "shuffle": "Shuffled in among the remaining cards",
+        "bottom": "Bottom of the deck",
+        "top": "Top of the deck (Foundry default)"
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "gatos-card-tools",
+  "title": "Gato's Card Tools",
+  "description": "손패의 카드를 한 장씩 또는 모두 원래 덱으로 되돌립니다. Hand Mini Bar 카드와 손패 창, 기본 손패·더미 시트에 '덱으로 되돌리기' 버튼을 붙이고, 되돌린 카드가 덱 맨 위에 쌓여 바로 다시 뽑히지 않도록 남은 카드 사이에 섞어 넣습니다. Hand Mini Bar 한국어 번역 포함. 시스템 무관.",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "name": "jesun"
+    }
+  ],
+  "url": "https://github.com/snowcat0w0/gatos-card-tools",
+  "manifest": "https://raw.githubusercontent.com/snowcat0w0/gatos-card-tools/master/module.json",
+  "download": "https://github.com/snowcat0w0/gatos-card-tools/releases/download/v0.2.0/gatos-card-tools.zip",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "gatos-lib",
+        "type": "module",
+        "compatibility": {
+          "minimum": "1.0.0-alpha.1"
+        },
+        "manifest": "https://raw.githubusercontent.com/snowcat0w0/gatos-lib/master/module.json"
+      }
+    ],
+    "recommends": [
+      {
+        "id": "hand-mini-bar",
+        "type": "module",
+        "reason": "손패 바의 카드마다 '덱으로 되돌리기' 버튼과 '모두 덱으로' 버튼이 붙습니다."
+      }
+    ]
+  },
+  "socket": true,
+  "esmodules": [
+    "scripts/module.js"
+  ],
+  "styles": [
+    "styles/card-tools.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ko",
+      "name": "한국어",
+      "path": "lang/ko.json"
+    }
+  ]
+}
